@@ -1,0 +1,59 @@
+models:
+  resnet18:
+    run: 20260715T145024037771Z_resnet18
+  swin_tiny:
+    run: 20260715T151630880979Z_swin_tiny
+
+activation_maximization:
+  layers:
+    resnet18:
+      early: layer1[-1]
+      middle: layer3[-1]
+      late: layer4[-1]
+    swin_tiny:
+      early: layers[0].blocks[-1].norm1
+      middle: layers[2].blocks[-1].norm1
+      late: layers[3].blocks[-1].norm1
+  channels_per_layer: 4
+  selection_score: mean_spatial_max
+  selection_batch_size: 16
+  parameterization: fixed_train_magnitude_phase_only
+  fourier_resolution: 224
+  prior:
+    split: train
+    class_balanced: true
+    pixel_space: rgb_logit
+    logit_epsilon: 0.00392156862745098
+  steps: 256
+  checkpoint_interval: 16
+  restarts: 3
+  learning_rate: 0.2
+  cosine_schedule: true
+  jitter_pixels: 8
+  scale_factors:
+    - 0.95
+    - 1.0
+    - 1.05
+  total_variation_weight: 0.01
+  l2_weight: 0.001
+  seed: 4200
+  class_output:
+    objective: target_logit_minus_logsumexp_other_logits
+    parameterization: fixed_train_magnitude_phase_only
+    fourier_resolution: 224
+    steps: 256
+    checkpoint_interval: 16
+    restarts: 3
+    learning_rate: 0.2
+    cosine_schedule: true
+    jitter_pixels: 8
+    scale_factors:
+      - 0.95
+      - 1.0
+      - 1.05
+    total_variation_weight: 0.01
+    l2_weight: 0.001
+    anchors_per_class: 3
+  output:
+    model_dir: models/activation_maximization
+    figure_dir: reports/figures

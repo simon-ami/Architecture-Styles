@@ -1,0 +1,33 @@
+model:
+  name: swin_tiny_patch4_window7_224.ms_in1k
+  pretrained: true
+  source: timm
+  training_mode: two_stage_transfer_learning
+  interpolation: bicubic
+
+training:
+  image_size: 224
+  batch_size: 16
+  warmup_epochs: 3
+  finetune_epochs: 12
+  head_learning_rate: 0.0003
+  backbone_learning_rate: 0.00002
+  weight_decay: 0.05
+  optimizer: adamw
+  early_stopping_patience: 4
+  class_weight: balanced
+  num_workers: 4
+  amp: true
+  seed: 42
+
+augmentation:
+  crop_scale: [0.80, 1.00]
+  horizontal_flip_probability: 0.5
+  color_jitter:
+    brightness: 0.20
+    contrast: 0.20
+    saturation: 0.20
+    hue: 0.05
+
+evaluation:
+  primary_metric: macro_f1

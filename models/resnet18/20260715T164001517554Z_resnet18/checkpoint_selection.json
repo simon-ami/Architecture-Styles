@@ -1,0 +1,12 @@
+{
+  "best": {
+    "epoch": 10,
+    "stage": "finetune",
+    "stage_epoch": 7,
+    "validation_accuracy": 0.84,
+    "validation_loss": 0.5147750735282898,
+    "validation_macro_f1": 0.8384365228267668
+  },
+  "early_stopped": true,
+  "epochs_completed": 14
+}

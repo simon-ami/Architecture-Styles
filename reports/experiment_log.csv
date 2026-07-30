@@ -1,0 +1,17 @@
+run_id,date,model,config,train_size,val_macro_f1,test_macro_f1,notes
+20260607T174838033999Z_majority,2026-06-07,majority,configs/dataset.yaml,1446,0.066667,,predicts Baroque architecture; validation only
+20260607T175522549487Z_hog_svm,2026-06-07,hog_svm,configs/hog_svm.yaml,1446,0.494358,,selected C=0.1; validation only
+20260607T201134913416Z_resnet18,2026-06-07,resnet18,configs/resnet18.yaml,1446,0.869300,,two-stage transfer learning; best epoch=6; validation only
+20260607T204349891709Z_swin_tiny,2026-06-07,swin_tiny,configs/swin_tiny.yaml,1446,0.837918,,two-stage transfer learning; best epoch=6; validation only
+20260610T221615117830Z_resnet18,2026-06-10,resnet18,configs/resnet18.yaml,1446,0.837690,,two-stage transfer learning; seed=43; best epoch=6; validation only
+20260610T221655803479Z_resnet18,2026-06-10,resnet18,configs/resnet18.yaml,1446,0.869925,,two-stage transfer learning; seed=44; best epoch=12; validation only
+20260610T221756919962Z_swin_tiny,2026-06-10,swin_tiny,configs/swin_tiny.yaml,1446,0.859649,,two-stage transfer learning; seed=43; best epoch=15; validation only
+20260610T221910126974Z_swin_tiny,2026-06-10,swin_tiny,configs/swin_tiny.yaml,1446,0.859693,,two-stage transfer learning; seed=44; best epoch=6; validation only
+20260715T144134232079Z_majority,2026-07-15,majority,configs/dataset.yaml,1446,0.066667,,predicts Baroque architecture; validation only
+20260715T145018719079Z_hog_svm,2026-07-15,hog_svm,configs/hog_svm.yaml,1446,0.494358,,selected C=0.1; validation only
+20260715T145024037771Z_resnet18,2026-07-15,resnet18,configs/resnet18.yaml,1446,0.869300,,two-stage transfer learning; seed=42; best epoch=6; validation only
+20260715T151630880979Z_swin_tiny,2026-07-15,swin_tiny,configs/swin_tiny.yaml,1446,0.839900,,two-stage transfer learning; seed=42; best epoch=9; validation only
+20260715T164001517554Z_resnet18,2026-07-15,resnet18,configs/resnet18.yaml,1446,0.838437,,two-stage transfer learning; seed=43; best epoch=10; validation only
+20260715T171116056771Z_resnet18,2026-07-15,resnet18,configs/resnet18.yaml,1446,0.869925,,two-stage transfer learning; seed=44; best epoch=12; validation only
+20260715T174114866466Z_swin_tiny,2026-07-15,swin_tiny,configs/swin_tiny.yaml,1446,0.857133,,two-stage transfer learning; seed=43; best epoch=7; validation only
+20260715T180613573965Z_swin_tiny,2026-07-15,swin_tiny,configs/swin_tiny.yaml,1446,0.859615,,two-stage transfer learning; seed=44; best epoch=8; validation only

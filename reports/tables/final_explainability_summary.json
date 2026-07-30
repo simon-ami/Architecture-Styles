@@ -1,0 +1,62 @@
+{
+  "counts": {
+    "outcome_groups": {
+      "both_correct": 160,
+      "both_wrong": 15,
+      "resnet_only_correct": 17,
+      "swin_only_correct": 8
+    },
+    "predictions_agree": 175,
+    "predictions_disagree": 25,
+    "test_images": 200
+  },
+  "cross_model": {
+    "agreed_prediction_images": 175,
+    "mean_agreed_prediction_grad_cam_spearman": -0.12267396633643865,
+    "mean_agreed_prediction_occlusion_spearman": 0.15029267408098385,
+    "mean_true_class_grad_cam_hottest_iou": 0.09462877659370734,
+    "mean_true_class_grad_cam_spearman": -0.09464611273581301,
+    "true_class_images": 200
+  },
+  "definitions": {
+    "aligned_cross_model_target": "true_class",
+    "bootstrap_samples": 10000,
+    "bootstrap_seed": 42,
+    "central_region_fraction": 0.6,
+    "decision_target": "predicted_class",
+    "hottest_attribution_fraction": 0.2,
+    "strongest_edge_fraction": 0.25
+  },
+  "models": {
+    "resnet18": {
+      "images": 200,
+      "mean_central_attribution_mass": 0.5269078876244057,
+      "mean_grad_cam_occlusion_hottest_iou": 0.27388375160163586,
+      "mean_grad_cam_occlusion_spearman": 0.3863086856191149,
+      "mean_strongest_edge_lift": 1.1341205975094748,
+      "median_grad_cam_occlusion_spearman": 0.4114783472107857
+    },
+    "swin_tiny": {
+      "images": 200,
+      "mean_central_attribution_mass": 0.23977614581640733,
+      "mean_grad_cam_occlusion_hottest_iou": 0.15974995293159225,
+      "mean_grad_cam_occlusion_spearman": 0.13464452797153106,
+      "mean_strongest_edge_lift": 0.8269540065652694,
+      "median_grad_cam_occlusion_spearman": 0.14245226398079752
+    }
+  },
+  "paired_model_differences": {
+    "grad_cam_occlusion_hottest_iou": {
+      "ci95_high": 0.14199652106537083,
+      "ci95_low": 0.08656204386256862,
+      "count": 200,
+      "mean_difference_resnet_minus_swin": 0.11413379867004358
+    },
+    "grad_cam_occlusion_spearman": {
+      "ci95_high": 0.3028674566845163,
+      "ci95_low": 0.2008248474806001,
+      "count": 200,
+      "mean_difference_resnet_minus_swin": 0.2516641576475838
+    }
+  }
+}

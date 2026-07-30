@@ -1,0 +1,29 @@
+features:
+  image_size:
+  - 128
+  - 128
+  grayscale: true
+  orientations: 9
+  pixels_per_cell:
+  - 8
+  - 8
+  cells_per_block:
+  - 2
+  - 2
+  block_norm: L2-Hys
+model:
+  type: LinearSVC
+  C_values:
+  - 0.1
+  - 1.0
+  - 10.0
+  class_weight: balanced
+  max_iter: 10000
+evaluation:
+  primary_metric: macro_f1
+  secondary_metrics:
+  - accuracy
+  - per_class_precision
+  - per_class_recall
+  - per_class_f1
+  - confusion_matrix

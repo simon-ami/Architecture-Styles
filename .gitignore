@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# uv
+.venv/
+
+# Environment files
+.env
+.env.*
+
+# Data
+data/download/
+data/raw/*
+!data/raw/.gitkeep
+
+# Model artifacts
+# Keep lightweight run metadata and analysis inputs reproducible. Binary
+# checkpoints, caches, attribution arrays, and generated images stay ignored.
+models/**
+!models/**/
+!models/**/*.json
+!models/**/*.csv
+!models/**/*.yaml
+!models/**/.gitkeep
+
+# Large experiment artifacts
+*.pt
+*.pth
+*.pkl
+*.joblib
+*.onnx
+
+# Full-resolution explainability review sheets
+reports/figures/final_explainability_candidates_*.png
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/

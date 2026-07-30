@@ -1,0 +1,11 @@
+{
+  "model": "majority",
+  "majority_class": "Baroque architecture",
+  "class_order": [
+    "Gothic architecture",
+    "Romanesque architecture",
+    "Baroque architecture",
+    "Bauhaus architecture",
+    "International style"
+  ]
+}

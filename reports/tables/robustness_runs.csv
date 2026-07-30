@@ -1,0 +1,7 @@
+model,seed,run_id,accuracy,macro_f1,selected_epoch,selected_stage,selected_finetune_epoch,gothic_vs_romanesque_errors,bauhaus_vs_international_style_errors
+resnet18,42,20260715T145024037771Z_resnet18,0.87,0.8693000693000693,6,finetune,3,3,9
+resnet18,43,20260715T164001517554Z_resnet18,0.84,0.8384365228267668,10,finetune,7,3,12
+resnet18,44,20260715T171116056771Z_resnet18,0.87,0.8699249530956848,12,finetune,9,1,11
+swin_tiny,42,20260715T151630880979Z_swin_tiny,0.84,0.8398999374609131,9,finetune,6,3,13
+swin_tiny,43,20260715T174114866466Z_swin_tiny,0.86,0.8571333830177716,7,finetune,4,3,10
+swin_tiny,44,20260715T180613573965Z_swin_tiny,0.86,0.8596153983731977,8,finetune,5,2,11

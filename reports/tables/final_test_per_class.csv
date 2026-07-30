@@ -1,0 +1,21 @@
+model,class,precision,recall,f1,support
+majority,Gothic architecture,0.0,0.0,0.0,40
+majority,Romanesque architecture,0.0,0.0,0.0,40
+majority,Baroque architecture,0.2,1.0,0.3333333333333333,40
+majority,Bauhaus architecture,0.0,0.0,0.0,40
+majority,International style,0.0,0.0,0.0,40
+hog_svm,Gothic architecture,0.5454545454545454,0.6,0.5714285714285714,40
+hog_svm,Romanesque architecture,0.32142857142857145,0.225,0.2647058823529412,40
+hog_svm,Baroque architecture,0.4406779661016949,0.65,0.5252525252525253,40
+hog_svm,Bauhaus architecture,0.64,0.4,0.49230769230769234,40
+hog_svm,International style,0.4772727272727273,0.525,0.5,40
+resnet18,Gothic architecture,0.8809523809523809,0.925,0.9024390243902439,40
+resnet18,Romanesque architecture,0.918918918918919,0.85,0.8831168831168831,40
+resnet18,Baroque architecture,0.9285714285714286,0.975,0.9512195121951219,40
+resnet18,Bauhaus architecture,0.8292682926829268,0.85,0.8395061728395061,40
+resnet18,International style,0.868421052631579,0.825,0.8461538461538461,40
+swin_tiny,Gothic architecture,0.8809523809523809,0.925,0.9024390243902439,40
+swin_tiny,Romanesque architecture,0.8974358974358975,0.875,0.8860759493670886,40
+swin_tiny,Baroque architecture,0.975,0.975,0.975,40
+swin_tiny,Bauhaus architecture,0.8148148148148148,0.55,0.6567164179104478,40
+swin_tiny,International style,0.6730769230769231,0.875,0.7608695652173914,40

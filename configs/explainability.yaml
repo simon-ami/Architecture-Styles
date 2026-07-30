@@ -1,0 +1,42 @@
+models:
+  resnet18:
+    checkpoint: models/final/resnet18/checkpoint.pt
+    config: models/final/resnet18/config.yaml
+    predictions: models/final/results/resnet18/predictions.csv
+    target_layer: layer4[-1]
+  swin_tiny:
+    checkpoint: models/final/swin_tiny/checkpoint.pt
+    config: models/final/swin_tiny/config.yaml
+    predictions: models/final/results/swin_tiny/predictions.csv
+    target_layer: layers[-1].blocks[-1].norm1
+
+grad_cam:
+  targets:
+    - predicted_class
+    - true_class
+  use_aug_smooth: false
+  use_eigen_smooth: false
+
+occlusion:
+  target: predicted_class
+  patch_size: 48
+  stride: 24
+  batch_size: 32
+  fill: imagenet_mean
+
+diagnostics:
+  central_region_fraction: 0.60
+  strongest_edge_fraction: 0.25
+  hottest_attribution_fraction: 0.20
+  bootstrap_samples: 10000
+  bootstrap_seed: 42
+
+qualitative:
+  shared_correct_per_class: 1
+  include_all_disagreements: true
+  include_all_shared_errors: true
+
+output:
+  model_dir: models/explainability
+  figure_dir: reports/figures
+  table_dir: reports/tables

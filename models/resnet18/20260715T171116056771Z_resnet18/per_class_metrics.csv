@@ -1,0 +1,6 @@
+class,precision,recall,f1,support
+Gothic architecture,0.9523809523809523,1.0,0.975609756097561,20
+Romanesque architecture,0.95,0.95,0.95,20
+Baroque architecture,1.0,0.95,0.9743589743589743,20
+Bauhaus architecture,0.7142857142857143,0.75,0.7317073170731707,20
+International style,0.7368421052631579,0.7,0.717948717948718,20

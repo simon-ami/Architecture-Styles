@@ -1,0 +1,39 @@
+dataset:
+  name: architectural_styles
+  source: kaggle_architectural_styles_dataset
+  raw_dir: data/raw
+  metadata_dir: data/metadata
+
+classes:
+  - Gothic architecture
+  - Romanesque architecture
+  - Baroque architecture
+  - Bauhaus architecture
+  - International style
+
+split:
+  train: 0.70
+  val: 0.15
+  test: 0.15
+  seed: 42
+  strategy: curated_evaluation
+  imbalance_ratio_threshold: 1.50
+
+review:
+  validation_per_class: 20
+  test_per_class: 40
+  reserve_per_split_per_class: 5
+  random_train_per_class: 5
+  embedding_outliers_per_class: 10
+
+cleaning:
+  minimum_width: 128
+  minimum_height: 128
+  perceptual_hash_distance: 5
+
+expected_raw_structure:
+  - data/raw/Gothic architecture/
+  - data/raw/Romanesque architecture/
+  - data/raw/Baroque architecture/
+  - data/raw/Bauhaus architecture/
+  - data/raw/International style/

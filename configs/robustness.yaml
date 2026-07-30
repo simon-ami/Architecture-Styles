@@ -1,0 +1,16 @@
+seeds: [42, 43, 44]
+
+models:
+  resnet18:
+    config: configs/resnet18.yaml
+    runs:
+      "42": 20260715T145024037771Z_resnet18
+  swin_tiny:
+    config: configs/swin_tiny.yaml
+    runs:
+      "42": 20260715T151630880979Z_swin_tiny
+
+output:
+  model_dir: models/robustness
+  report_dir: reports/tables
+  figure: reports/figures/robustness_macro_f1.png

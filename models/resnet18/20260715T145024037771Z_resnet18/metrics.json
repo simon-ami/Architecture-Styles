@@ -1,0 +1,86 @@
+{
+  "accuracy": 0.87,
+  "classes": [
+    "Gothic architecture",
+    "Romanesque architecture",
+    "Baroque architecture",
+    "Bauhaus architecture",
+    "International style"
+  ],
+  "confusion_matrix": [
+    [
+      18,
+      2,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      19,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      20,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      16,
+      3
+    ],
+    [
+      0,
+      0,
+      0,
+      6,
+      14
+    ]
+  ],
+  "images": 100,
+  "macro_f1": 0.8693000693000693,
+  "per_class": [
+    {
+      "class": "Gothic architecture",
+      "f1": 0.9230769230769231,
+      "precision": 0.9473684210526315,
+      "recall": 0.9,
+      "support": 20
+    },
+    {
+      "class": "Romanesque architecture",
+      "f1": 0.9047619047619048,
+      "precision": 0.8636363636363636,
+      "recall": 0.95,
+      "support": 20
+    },
+    {
+      "class": "Baroque architecture",
+      "f1": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "support": 20
+    },
+    {
+      "class": "Bauhaus architecture",
+      "f1": 0.7619047619047619,
+      "precision": 0.7272727272727273,
+      "recall": 0.8,
+      "support": 20
+    },
+    {
+      "class": "International style",
+      "f1": 0.7567567567567568,
+      "precision": 0.8235294117647058,
+      "recall": 0.7,
+      "support": 20
+    }
+  ]
+}

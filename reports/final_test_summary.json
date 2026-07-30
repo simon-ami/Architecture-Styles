@@ -1,0 +1,25 @@
+{
+  "completed_at": "2026-07-15T19:36:54.388633+00:00",
+  "manifest_sha256": "281f197fc01cb70f292fa6eb0d44f414b2b80226ddc02b59d389b2363a9bd3d4",
+  "models": {
+    "hog_svm": {
+      "accuracy": 0.48,
+      "macro_f1": 0.470738934268346
+    },
+    "majority": {
+      "accuracy": 0.2,
+      "macro_f1": 0.06666666666666667
+    },
+    "resnet18": {
+      "accuracy": 0.885,
+      "macro_f1": 0.8844870877391202
+    },
+    "swin_tiny": {
+      "accuracy": 0.84,
+      "macro_f1": 0.8362201913770344
+    }
+  },
+  "test_evaluated": true,
+  "test_images": 200,
+  "train_validation_images": 1546
+}

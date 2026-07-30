@@ -1,0 +1,70 @@
+{
+  "channels_per_layer": 4,
+  "checkpoint_interval": 16,
+  "class_output": {
+    "anchor_images": 30,
+    "anchor_split": "val",
+    "anchors_per_class": 3,
+    "checkpoint_interval": 16,
+    "cosine_schedule": true,
+    "figures": {
+      "resnet18": "reports/figures/class_activation_maximization_resnet18_fourier.png",
+      "swin_tiny": "reports/figures/class_activation_maximization_swin_tiny_fourier.png"
+    },
+    "fourier_resolution": 224,
+    "objective": "target_logit_minus_logsumexp_other_logits",
+    "optimization_images": 30,
+    "parameterization": "fixed_train_magnitude_phase_only",
+    "restarts": 3,
+    "steps": 256,
+    "transformations": {
+      "rotation_degrees": 0,
+      "scale_factors": [
+        0.95,
+        1.0,
+        1.05
+      ],
+      "translation_jitter_pixels": 8
+    }
+  },
+  "cosine_schedule": true,
+  "device": "mps",
+  "experiment_log_updated": false,
+  "figures": {
+    "resnet18": "reports/figures/activation_maximization_resnet18.png",
+    "swin_tiny": "reports/figures/activation_maximization_swin_tiny.png"
+  },
+  "layers_per_model": 3,
+  "models": {
+    "resnet18": "20260715T145024037771Z_resnet18",
+    "swin_tiny": "20260715T151630880979Z_swin_tiny"
+  },
+  "optimization_images": 72,
+  "output_dir": "models/activation_maximization/20260727T095924230171Z_activation_maximization",
+  "parameterization": {
+    "prior": {
+      "class_balanced": true,
+      "model_specific_validation_preprocessing": true,
+      "pixel_space": "rgb_logit",
+      "split": "train",
+      "training_images": 1446
+    },
+    "resolution": 224,
+    "type": "fixed_train_magnitude_phase_only"
+  },
+  "restarts": 3,
+  "run_id": "20260727T095924230171Z_activation_maximization",
+  "selected_images": 24,
+  "steps": 256,
+  "test_evaluated": false,
+  "transformations": {
+    "rotation_degrees": 0,
+    "scale_factors": [
+      0.95,
+      1.0,
+      1.05
+    ],
+    "translation_jitter_pixels": 8
+  },
+  "validation_images": 100
+}

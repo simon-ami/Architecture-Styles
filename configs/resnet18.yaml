@@ -1,0 +1,32 @@
+model:
+  name: resnet18
+  pretrained: true
+  source: torchvision
+  training_mode: two_stage_transfer_learning
+
+training:
+  image_size: 224
+  batch_size: 32
+  warmup_epochs: 3
+  finetune_epochs: 12
+  head_learning_rate: 0.0003
+  backbone_learning_rate: 0.00003
+  weight_decay: 0.0001
+  optimizer: adamw
+  early_stopping_patience: 4
+  class_weight: balanced
+  num_workers: 4
+  amp: true
+  seed: 42
+
+augmentation:
+  crop_scale: [0.80, 1.00]
+  horizontal_flip_probability: 0.5
+  color_jitter:
+    brightness: 0.20
+    contrast: 0.20
+    saturation: 0.20
+    hue: 0.05
+
+evaluation:
+  primary_metric: macro_f1
